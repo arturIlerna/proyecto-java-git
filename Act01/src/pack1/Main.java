@@ -7,6 +7,8 @@ public class Main {
 		System.out.println("Hola Mundo");
 		System.out.println("Creacion rama1");
 		System.out.println("segundo commit rama1");
+		System.out.println("Primer commit rama2");
+		System.out.println("Segundo commit rama2");
 	}
 
 }
